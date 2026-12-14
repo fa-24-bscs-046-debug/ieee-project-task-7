@@ -1,0 +1,44 @@
+SAMPLE UNIVERSITY - BS COMPUTER SCIENCE STUDENT HANDBOOK
+(Fictional document created for testing the RAG assistant.)
+
+1. PROGRAM OVERVIEW
+The Bachelor of Science in Computer Science (BSCS) is a four-year program divided into eight semesters. Each semester lasts sixteen weeks of teaching followed by two weeks of examinations. Students must complete a minimum of 130 credit hours, including core courses, electives, a software engineering project and a final-year capstone project spread across the seventh and eighth semesters.
+
+2. ATTENDANCE POLICY
+Students must maintain at least 75% attendance in every course to be eligible to sit the final examination. Students whose attendance falls between 65% and 74% may apply to the Dean for a condonation, which requires a medical certificate or other documentary proof and is granted at most once per academic year. Students below 65% attendance are marked as "Short Attendance" and must repeat the course. Late arrival of more than fifteen minutes is recorded as an absence.
+
+3. EXAMINATION POLICY
+Each course has a midterm examination in week eight and a final examination after week sixteen. Students must carry their university ID card to every examination. Mobile phones, smart watches and any unauthorized notes are strictly prohibited in the examination hall; possession of such material is treated as use of unfair means. Students arriving more than thirty minutes after the start of a paper will not be allowed to enter. Use of unfair means results in a zero in that paper and a referral to the Disciplinary Committee. Students who miss a midterm for a valid reason may apply for a makeup exam within one week by submitting an application to the Controller of Examinations.
+
+4. GRADING AND ASSESSMENT
+The final grade in a theory course is calculated as follows: quizzes and assignments 20%, midterm examination 30%, final examination 50%. For courses with a lab component, the lab accounts for 25% of the total marks. A grade of D is the minimum passing grade; a grade of F means the student must repeat the course. Students may apply for rechecking of a final examination paper within five working days of result announcement by paying the rechecking fee.
+
+5. GRADUATION REQUIREMENTS
+To graduate, a student must complete all 130 credit hours and achieve a minimum cumulative GPA (CGPA) of 2.00 out of 4.00. Students with a CGPA of 3.50 or above at graduation receive the Dean's Honor Award. A student must also clear all outstanding dues and submit the final-year project report before the degree is issued.
+
+6. ACADEMIC PROBATION
+A student whose semester GPA falls below 2.00 is placed on academic probation for the following semester. A student placed on probation for three consecutive semesters may be asked to withdraw from the program. Students on probation may register for a maximum of four courses per semester.
+
+7. MAXIMUM DURATION OF STUDY
+The maximum time allowed to complete the BSCS degree is seven years from the date of first enrollment. Semesters in which a student has formally frozen enrollment do not count toward this limit, but a student may freeze at most two semesters in total.
+
+8. COURSE REGISTRATION, ADD/DROP AND WITHDRAWAL
+Course registration opens two weeks before the start of each semester. A student may register for a minimum of three and a maximum of six courses per semester, up to a limit of 18 credit hours. Courses may be added or dropped without penalty during the first week of teaching. A student may withdraw from a course up to the end of week ten; the course then appears as "W" on the transcript and does not affect the GPA. Withdrawal after week ten is not permitted.
+
+9. FEES, SCHOLARSHIPS AND REFUNDS
+Tuition fee is charged per semester and must be paid before the start of week three. A late fee of 500 rupees per week is added after the deadline, and a student who has not paid by week six is barred from attending classes. Merit scholarships covering 50% of tuition are awarded to the top three students of each section based on the previous semester's GPA. Students who withdraw from the university before the end of the first week receive an 80% refund of tuition; after week one no tuition refund is given.
+
+10. PLAGIARISM AND ACADEMIC INTEGRITY
+All submitted work must be the student's own. Copying code, text or reports from other students, websites or AI tools without acknowledgement is plagiarism. A first offence results in a zero for the assessment and a written warning. A second offence results in failure in the course. A third offence is referred to the Disciplinary Committee and may lead to suspension for one or more semesters.
+
+11. LIBRARY AND LABORATORY FACILITIES
+The central library is open from 8:00 AM to 8:00 PM, Monday to Saturday, and is closed on Sundays and public holidays. Students may borrow up to four books for fourteen days and may renew each book once. Overdue books are charged 20 rupees per day. Computer laboratories are open until 6:00 PM on weekdays, and students must log in with their university ID. Food and drinks are not allowed inside the laboratories.
+
+12. FINAL YEAR PROJECT AND INTERNSHIP
+Students complete the final year project over the seventh and eighth semesters in groups of two to three. Each group is assigned a faculty supervisor and must submit a proposal in week four of semester seven. A progress presentation is held in week ten of semester seven and a final defence takes place at the end of semester eight in front of an evaluation committee. A six-week summer internship at an approved company is compulsory and must be completed before the start of the eighth semester.
+
+13. GRADE POINTS AND RESULT APPEALS
+Letter grades map to grade points as follows: A is 4.00, B is 3.00, C is 2.00, D is 1.00 and F is 0.00, with plus and minus variants in between. Semester GPA is the credit-weighted average of grade points in that semester, and CGPA is the credit-weighted average across all semesters. A failed course may be repeated; when it is repeated, the new grade replaces the old grade in the CGPA, and the original attempt remains visible on the transcript. Students who disagree with a final grade may submit an appeal to the Dean within ten working days of the result announcement.
+
+14. STUDENT SUPPORT AND CONTACT
+The Student Affairs Office handles ID cards, transcripts and character certificates and is open from 9:00 AM to 4:00 PM on working days. An official transcript takes five working days to process and costs 1,000 rupees. The Academic Counselling Cell offers free, confidential counselling to any student, and appointments can be booked at the Student Affairs Office.
